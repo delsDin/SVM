@@ -81,14 +81,11 @@ Le modèle classe correctement **213 passagers sur 262** et s'appuie sur **455 v
 * `dataset/titanic.csv` : Jeu de données complet initial (1 309 lignes, 15 colonnes).
 * `dataset/titanic.md` : Dictionnaire descriptif des 15 variables.
 * `dataset/train.csv` et `dataset/test.csv` : Jeux d'entraînement (1 047 lignes) et de test (262 lignes) exportés après prétraitement.
-* `EDA.ipynb` : Notebook d'analyse exploratoire des données.
-* `Pretraitement.ipynb` : Notebook détaillé du pipeline de nettoyage et de prétraitement.
-* `Tutoriel_SVM_Titanic.ipynb` : Notebook tutoriel complet regroupant le prétraitement, la modélisation SVM, les graphiques d'évaluation et l'interprétation des résultats.
+* `notebook/EDA.ipynb` : Notebook d'analyse exploratoire des données.
+* `notebook/Pretraitement.ipynb` : Notebook détaillé du pipeline de nettoyage et de prétraitement.
+* `SVM_Titanic.ipynb` : Notebook tutoriel complet regroupant le prétraitement, la modélisation SVM, les graphiques d'évaluation et l'interprétation des résultats.
 * `svm.py` : Script Python complet et documenté allant du prétraitement jusqu'à l'évaluation finale et l'analyse d'importance des variables.
-* `m5_modelisation.py` : Script dédié au module de modélisation et d'évaluation M5.
-* `m6_scriptfinal.py` : Script de lancement global du projet.
 * `requirements.txt` : Liste des bibliothèques Python nécessaires au projet.
-* `rapports/` : Dossier contenant les parties rédigées du rapport final.
 
 ## 7. Installation et exécution
 
